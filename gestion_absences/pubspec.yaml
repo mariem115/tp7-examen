@@ -1,0 +1,22 @@
+name: gestion_absences
+description: "Suite TP7 - Gestion des absences (Flutter + Spring Boot)"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # HTTP requests to the Spring Boot backend
+  http: ^1.2.2
+  # chart of the absences (question 6 of the TP)
+  fl_chart: ^1.0.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
